@@ -1,5 +1,5 @@
 plugins {
-    kotlin("jvm") version "2.3.21" apply false
+    kotlin("jvm") version "2.4.0" apply false
     kotlin("plugin.serialization") version "2.3.21" apply false
     id("org.jetbrains.kotlinx.kover") version "0.9.8" apply false
     id("org.jlleitschuh.gradle.ktlint") version "14.2.0" apply false
