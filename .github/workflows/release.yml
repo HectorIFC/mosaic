@@ -21,7 +21,7 @@ jobs:
     name: Version, Tag & Publish
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 0  # full history required for conventional commits parsing
 
